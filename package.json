@@ -1,0 +1,18 @@
+{
+  "name": "sanchita",
+  "version": "1.0.0",
+  "description": "This is our first selenium automation practice projects and it is developing by js",
+  "license": "ISC",
+  "author": "sanchita",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/**/*.test.js --timeout 30000"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.51.0"
+  },
+  "devDependencies": {
+    "mocha": "^12.0.3"
+  }
+}
